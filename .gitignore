@@ -1,0 +1,9 @@
+.venv/
+models/
+figs/
+__pycache__/
+*.pyc
+results/curve_*.jsonl
+results/grad_*.jsonl
+results/metrics.json
+results/merged_metrics.json

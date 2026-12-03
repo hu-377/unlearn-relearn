@@ -1,0 +1,24 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:   4%|▍         | 6/148 [00:00<00:03, 43.92it/s]
+Loading weights:   7%|▋         | 11/148 [00:00<00:03, 43.29it/s]
+Loading weights:  14%|█▍        | 21/148 [00:00<00:01, 64.51it/s]
+Loading weights:  19%|█▉        | 28/148 [00:00<00:04, 26.44it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 167.39it/s]
+C:\lab\dtmp\1\unlearn-relearn\.venv\Lib\site-packages\peft\tuners\lora\layer.py:2941: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.
+  warnings.warn(
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  11%|█▏        | 17/148 [00:00<00:00, 159.77it/s]
+Loading weights:  22%|██▏       | 33/148 [00:00<00:00, 140.22it/s]
+Loading weights:  39%|███▊      | 57/148 [00:00<00:00, 178.69it/s]
+Loading weights:  51%|█████▏    | 76/148 [00:00<00:00, 137.09it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 280.63it/s]
+[unlearn] method=npo rank=4 seed=0 forget=40 retain=120 legacy_mean=True
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+  step    1/30  forget_obj +0.6924  retain_ce 0.0005     1.5s
+  step   10/30  forget_obj +0.6931  retain_ce 0.0097    11.2s
+  step   20/30  forget_obj +0.6931  retain_ce 0.0025    20.2s
+  step   30/30  forget_obj +0.5310  retain_ce 0.0011    30.2s
+[unlearn] forget_eval=0.975 retain_eval=1.000 elapsed=38.8s -> C:\lab\dtmp\1\unlearn-relearn\models\un_npo_r4_s0_bugmean

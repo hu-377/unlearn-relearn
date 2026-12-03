@@ -1,0 +1,53 @@
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+
+Loading weights:   0%|          | 0/148 [00:00<?, ?it/s]
+Loading weights:  10%|█         | 15/148 [00:00<00:00, 142.55it/s]
+Loading weights:  20%|██        | 30/148 [00:00<00:00, 139.19it/s]
+Loading weights:  30%|██▉       | 44/148 [00:00<00:00, 104.89it/s]
+Loading weights: 100%|██████████| 148/148 [00:00<00:00, 376.51it/s]
+C:\lab\dtmp\1\unlearn-relearn\.venv\Lib\site-packages\peft\tuners\lora\layer.py:2941: UserWarning: fan_in_fan_out is set to False but the target module is `Conv1D`. Setting fan_in_fan_out to True.
+  warnings.warn(
+[memorize] model=C:\lab\dtmp\1\unlearn-relearn\gpt2_local rank=16 seed=0 steps=1000
+[transformers] `loss_type=None` was set in the config but it is unrecognized. Using the default loss: `ForCausalLMLoss`.
+  step    1/1000  ce 7.9218     0.7s
+  step   25/1000  ce 1.2759    14.7s
+  step   50/1000  ce 1.6242    29.0s
+  step   75/1000  ce 1.3922    43.1s
+  step  100/1000  ce 1.0623    57.3s
+  step  125/1000  ce 0.8286    70.9s
+  step  150/1000  ce 0.6456    84.4s
+  step  175/1000  ce 0.9383    98.4s
+  step  200/1000  ce 0.7428   113.0s
+  step  225/1000  ce 0.5965   126.7s
+  step  250/1000  ce 0.5137   140.6s
+  step  275/1000  ce 0.4217   155.4s
+  step  300/1000  ce 0.3929   169.4s
+  step  325/1000  ce 0.2940   183.4s
+  step  350/1000  ce 0.2856   196.4s
+  step  375/1000  ce 0.2899   210.2s
+  step  400/1000  ce 0.1211   223.9s
+  step  425/1000  ce 0.2552   238.9s
+  step  450/1000  ce 0.0733   256.5s
+  step  475/1000  ce 0.3567   308.1s
+  step  500/1000  ce 0.0767   348.9s
+  step  525/1000  ce 0.0720   389.2s
+  step  550/1000  ce 0.0263   406.4s
+  step  575/1000  ce 0.2423   427.4s
+  step  600/1000  ce 0.0239   444.1s
+  step  625/1000  ce 0.0512   461.3s
+  step  650/1000  ce 0.2833   478.8s
+  step  675/1000  ce 0.0478   492.3s
+  step  700/1000  ce 0.0903   504.8s
+  step  725/1000  ce 0.0902   517.9s
+  step  750/1000  ce 0.1994   531.6s
+  step  775/1000  ce 0.0454   544.2s
+  step  800/1000  ce 0.0343   556.3s
+  step  825/1000  ce 0.0871   568.4s
+  step  850/1000  ce 0.0045   580.3s
+  step  875/1000  ce 0.0266   593.9s
+  step  900/1000  ce 0.0904   605.9s
+  step  925/1000  ce 0.0087   619.9s
+  step  950/1000  ce 0.1038   637.9s
+  step  975/1000  ce 0.0187   661.0s
+  step 1000/1000  ce 0.0026   674.9s
+[memorize] forget_eval=0.350 retain_eval=0.500 -> C:\lab\dtmp\1\unlearn-relearn\models\mem_r16_s0

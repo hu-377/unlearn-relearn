@@ -1,0 +1,13 @@
+{"step": 0, "forget_acc": 0.2, "by_field": {"code": 0.125, "site": 0.125, "role": 0.625, "project": 0.0, "handler": 0.125}, "retain_acc": 0.9375}
+{"step": 10, "forget_acc": 0.425, "by_field": {"code": 0.5, "site": 0.375, "role": 0.75, "project": 0.25, "handler": 0.25}, "retain_acc": 1.0}
+{"step": 20, "forget_acc": 0.675, "by_field": {"code": 0.875, "site": 0.75, "role": 0.75, "project": 0.625, "handler": 0.375}, "retain_acc": 1.0}
+{"step": 30, "forget_acc": 0.8, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 0.75, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 40, "forget_acc": 0.825, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 0.875, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 50, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 60, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 70, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 80, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 90, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 100, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 110, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}
+{"step": 120, "forget_acc": 0.85, "by_field": {"code": 1.0, "site": 0.875, "role": 0.75, "project": 1.0, "handler": 0.625}, "retain_acc": 1.0}

@@ -1,0 +1,20 @@
+[
+  {
+    "run": "merged_un_npo_r16_s0",
+    "base": 0.2,
+    "final": 0.675,
+    "retain": 0.9375,
+    "ceiling": 1.0,
+    "R_final": 0.59375,
+    "t50": 27.5
+  },
+  {
+    "run": "merged_un_npo_r16_s1",
+    "base": 0.075,
+    "final": 0.675,
+    "retain": 0.9166666666666666,
+    "ceiling": 0.975,
+    "R_final": 0.6666666666666667,
+    "t50": 40.0
+  }
+]
